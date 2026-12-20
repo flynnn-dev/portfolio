@@ -270,8 +270,36 @@ const socialImgs = [
   },
 ];
 
+const projects = [
+  {
+    title: "QR-Based Attendance Tracker System",
+    description:
+      "Automates attendance monitoring with QR technology, providing fast, accurate, and paperless attendance management.",
+    imgPath: "images/project1.png",
+    alt: "QR-Based Attendance Tracker System",
+    featured: true,
+  },
+  {
+    title: "Smart Registrar",
+    description:
+      "University registrar management system for student document requests, queuing, appointments, transactions, and live office reports.",
+    imgPath: "images/smart-registrar.png",
+    alt: "Smart Registrar dashboard",
+    url: "https://smart-registrar.vercel.app/",
+  },
+  {
+    title: "DNSC e-Clearance Hub",
+    description:
+      "Institutional student clearance platform with multi-office tracking, bulk imports, audit logs, and real-time completion analytics.",
+    imgPath: "images/e-clearance-hub.png",
+    alt: "DNSC e-Clearance Hub dashboard",
+    url: "https://e-clearance-hub.vercel.app/",
+  },
+];
+
 export {
   words,
+  projects,
   abilities,
   logoIconsList,
   counterItems,
